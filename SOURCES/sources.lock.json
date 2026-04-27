@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "IPC-Run-20231003.0.tar.gz",
+      "gost12": "023cc169f4bac70d41cfa6815e6ca4c031d07ebd3c5a38ff20400e8ed45b6e2b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "IPC-Run-20231003.0.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/T/TO/TODDR/IPC-Run-20231003.0.tar.gz",
+      "sha256": "eb25bbdf5913d291797ef1bfe998f15130b455d3ed02aacde6856f0b25e4fe57",
+      "size": 135491,
+      "token": "https://cpan.metacpan.org/authors/id/T/TO/TODDR/IPC-Run-20231003.0.tar.gz",
+      "wanted": "IPC-Run-20231003.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-IPC-Run",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "20231003.0-1",
+    "name": "perl-IPC-Run",
+    "release": "1",
+    "version": "20231003.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-IPC-Run.spec",
+    "gost12": "4a6fc98fddd4bde9638fdff9e335e33cb7f05d2de14da1173cd2b042cc82b665",
+    "preprocessed_sha256": "c54a9d60a6e970d3e6f1fc3f5f24b1ca38d92fc761dc2e6988f3baf877beb1b3",
+    "sha256": "9f3a339280863354ad6798d2294cc0f04ce307b05aca1acee90185e66058b413"
+  }
+}
